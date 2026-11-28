@@ -36,3 +36,9 @@ LegalEase is an AI-powered system designed to translate complex legal text into 
 
 ## Design Aesthetics
 The UI follows an "Obsidian & Emerald" theme, emphasizing trust, clarity, and modern technology.
+
+---
+
+## 💼 Need business software like this built?
+
+I build business systems (billing, customers, stock) and custom web apps for small businesses in Mumbai — [Business Software in Mumbai — from ₹39,999](https://www.samadshaikh.dev/services/business-software-mumbai) · [samadshaikh.dev](https://www.samadshaikh.dev/)
